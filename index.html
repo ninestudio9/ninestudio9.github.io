@@ -160,6 +160,40 @@
   }
   .card-go .arr { transition: transform .16s ease; }
   a.card:hover .card-go .arr { transform: translateX(3px); }
+  /* blogs & channels */
+  .sec-lead { margin: -4px 0 14px; font-size: 13.5px; color: var(--ink-2); }
+  .channels { display: grid; gap: 10px; grid-template-columns: 1fr; }
+  @media (min-width: 720px) { .channels { grid-template-columns: 1fr 1fr; } }
+  a.channel {
+    display: flex; align-items: center; gap: 14px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 14px 16px;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: var(--shadow);
+    transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+  }
+  a.channel:hover, a.channel:focus-visible {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--accent);
+  }
+  a.channel:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .ch-icon {
+    width: 40px; height: 40px; border-radius: 11px;
+    background: var(--accent-soft); color: var(--accent);
+    display: grid; place-items: center;
+    font-weight: 800; font-size: 15px;
+    flex-shrink: 0;
+  }
+  .ch-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .ch-name { font-size: 15px; font-weight: 800; letter-spacing: -0.01em; }
+  .ch-desc { font-size: 12.5px; color: var(--ink-2); }
+  .ch-host { font-size: 11.5px; color: var(--ink-2); opacity: .8; word-break: break-all; }
+  .ch-arr { margin-left: auto; color: var(--accent); font-weight: 700; flex-shrink: 0; transition: transform .16s ease; }
+  a.channel:hover .ch-arr { transform: translateX(3px); }
   /* placeholder */
   .soon {
     border: 1px dashed var(--line);
@@ -288,6 +322,84 @@
         <strong>다음 도구 준비 중</strong>
         <p>계산·정리·문서 작성에 쓰는 도구를 이 페이지에 계속 추가합니다. 즐겨찾기해 두고 필요할 때 다시 열어 보세요.</p>
       </div>
+    </section>
+
+    <div class="sec-head">
+      <h2>천천히, 그래도 — 블로그 &amp; 채널</h2>
+      <span>7곳</span>
+    </div>
+    <p class="sec-lead">생활에 바로 쓰는 정보를 매일 하나씩 정리해 올리는 블로그입니다. 링크는 새 창에서 열립니다.</p>
+
+    <section class="channels">
+      <a class="channel" href="https://ai-daily-notes-2026.blogspot.com" target="_blank" rel="noopener">
+        <span class="ch-icon" aria-hidden="true">재</span>
+        <span class="ch-body">
+          <span class="ch-name">재테크·세금·AI</span>
+          <span class="ch-desc">절세·연말정산·투자와 AI 활용 정보를 쉽게 풀어 씁니다.</span>
+          <span class="ch-host">ai-daily-notes-2026.blogspot.com</span>
+        </span>
+        <span class="ch-arr" aria-hidden="true">→</span>
+      </a>
+
+      <a class="channel" href="https://smart-health-ins-2026.blogspot.com" target="_blank" rel="noopener">
+        <span class="ch-icon" aria-hidden="true">건</span>
+        <span class="ch-body">
+          <span class="ch-name">건강·보험</span>
+          <span class="ch-desc">계절별 건강 관리와 보험 점검을 생활 눈높이로 정리합니다.</span>
+          <span class="ch-host">smart-health-ins-2026.blogspot.com</span>
+        </span>
+        <span class="ch-arr" aria-hidden="true">→</span>
+      </a>
+
+      <a class="channel" href="https://kr-benefit-report-2026.blogspot.com" target="_blank" rel="noopener">
+        <span class="ch-icon" aria-hidden="true">혜</span>
+        <span class="ch-body">
+          <span class="ch-name">생활혜택·지원금</span>
+          <span class="ch-desc">놓치기 쉬운 정부 지원금·환급·생활 혜택을 한눈에 모았습니다.</span>
+          <span class="ch-host">kr-benefit-report-2026.blogspot.com</span>
+        </span>
+        <span class="ch-arr" aria-hidden="true">→</span>
+      </a>
+
+      <a class="channel" href="https://home-auto-guide-2026.blogspot.com" target="_blank" rel="noopener">
+        <span class="ch-icon" aria-hidden="true">집</span>
+        <span class="ch-body">
+          <span class="ch-name">내집·내차</span>
+          <span class="ch-desc">주거·자동차 보험과 비용을 아끼는 실전 가이드입니다.</span>
+          <span class="ch-host">home-auto-guide-2026.blogspot.com</span>
+        </span>
+        <span class="ch-arr" aria-hidden="true">→</span>
+      </a>
+
+      <a class="channel" href="https://digital-toolbox-2026.blogspot.com" target="_blank" rel="noopener">
+        <span class="ch-icon" aria-hidden="true">디</span>
+        <span class="ch-body">
+          <span class="ch-name">디지털 생산성</span>
+          <span class="ch-desc">일정·메모·문서 관리를 돕는 앱과 생산성 도구를 소개합니다.</span>
+          <span class="ch-host">digital-toolbox-2026.blogspot.com</span>
+        </span>
+        <span class="ch-arr" aria-hidden="true">→</span>
+      </a>
+
+      <a class="channel" href="https://smart-desk-tech-2026.blogspot.com" target="_blank" rel="noopener">
+        <span class="ch-icon" aria-hidden="true">EN</span>
+        <span class="ch-body">
+          <span class="ch-name">Smart Desk &amp; Tech</span>
+          <span class="ch-desc">데스크 셋업·모니터·USB-C 허브 등 IT 기기 구매 가이드 (English).</span>
+          <span class="ch-host">smart-desk-tech-2026.blogspot.com</span>
+        </span>
+        <span class="ch-arr" aria-hidden="true">→</span>
+      </a>
+
+      <a class="channel" href="https://smart-it-note.tistory.com" target="_blank" rel="noopener">
+        <span class="ch-icon" aria-hidden="true">IT</span>
+        <span class="ch-body">
+          <span class="ch-name">스마트 IT·생활테크</span>
+          <span class="ch-desc">생활에 바로 쓰는 IT 기기와 테크 꿀팁을 소개합니다.</span>
+          <span class="ch-host">smart-it-note.tistory.com</span>
+        </span>
+        <span class="ch-arr" aria-hidden="true">→</span>
+      </a>
     </section>
 
     <section class="notes">
