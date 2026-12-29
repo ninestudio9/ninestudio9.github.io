@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Room Shift — Shop the pieces from our videos</title>
+  <meta name="description" content="Tiny spaces, big shifts. Shop the lighting, furniture and decor from Room Shift's small-space makeover videos — starting with EP07, a 4.2m² Milan studio corner.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#f5efe3">
+  <link rel="canonical" href="https://ninestudio9.github.io/roomshift/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Room Shift">
+  <meta property="og:title" content="Room Shift — Shop the pieces from our videos">
+  <meta property="og:description" content="Tiny spaces, big shifts — shop the pieces from our videos. EP07: Milan 4.2m², one lamp, three moods.">
+  <meta property="og:url" content="https://ninestudio9.github.io/roomshift/">
+  <meta property="og:image" content="https://ninestudio9.github.io/roomshift/assets/ep07-hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Room Shift — Shop the pieces from our videos">
+  <meta name="twitter:description" content="Tiny spaces, big shifts — shop the pieces from our videos. EP07: Milan 4.2m², one lamp, three moods.">
+  <meta name="twitter:image" content="https://ninestudio9.github.io/roomshift/assets/ep07-hero.jpg">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --paper: #f5efe3;
+      --card: #fcf8f0;
+      --ink: #211b15;
+      --ink-2: #6b5f51;
+      --line: rgba(33, 27, 21, 0.14);
+      --line-2: rgba(33, 27, 21, 0.26);
+      --accent: #9c4a27;
+      --accent-ink: #fdf7ec;
+      --maxw: 760px;
+      --serif: "Cormorant Garamond", "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", serif;
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(1100px 480px at 50% -160px, #fbf7ee 0%, rgba(251, 247, 238, 0) 72%),
+        var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 15px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; }
+    .masthead__logo, .episode__title, .shop__title, .card__num, .card__name, .price {
+      font-variant-numeric: lining-nums;
+      font-feature-settings: "lnum" 1;
+    }
+    .wrap { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 20px; }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      font-family: var(--sans);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    /* ---------- Masthead ---------- */
+    .masthead { padding: 38px 0 22px; text-align: center; }
+    .masthead__logo {
+      margin: 0 0 10px;
+      padding-left: 0.24em;
+      font-family: var(--serif);
+      font-weight: 600;
+      font-size: clamp(32px, 9vw, 46px);
+      line-height: 1;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+    }
+    .masthead__tagline {
+      margin: 0 auto;
+      max-width: 26em;
+      font-family: var(--serif);
+      padding: 0 6px;
+      font-style: italic;
+      font-size: 18px;
+      line-height: 1.42;
+    }
+    .masthead__ornament {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      max-width: 300px;
+      margin: 20px auto 14px;
+      color: var(--accent);
+      font-size: 10px;
+    }
+    .masthead__ornament::before,
+    .masthead__ornament::after { content: ""; height: 1px; flex: 1; background: var(--line-2); }
+    .masthead__disclosure {
+      max-width: 32em;
+      margin: 0 auto;
+      font-size: 11px;
+      line-height: 1.55;
+      letter-spacing: 0.01em;
+      color: var(--ink-2);
+    }
+
+    /* ---------- Episode ---------- */
+    .episode { padding-top: 26px; }
+    .episode__head { padding-bottom: 20px; }
+    .episode__title {
+      margin: 0 0 10px;
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(34px, 9.5vw, 52px);
+      line-height: 1.04;
+      letter-spacing: -0.01em;
+    }
+    .episode__title em { font-style: italic; font-weight: 500; color: var(--accent); }
+    .episode__dek {
+      max-width: 34em;
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: var(--ink-2);
+    }
+
+    .hero { margin: 0 auto; }
+    .hero picture, .hero img { width: 100%; }
+    .hero img { background: #d9cdbb; }
+    .hero figcaption {
+      padding: 12px 20px 0;
+      font-size: 10.5px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      text-align: center;
+      color: var(--ink-2);
+    }
+    @media (min-width: 640px) {
+      .hero { width: min(540px, 42vh); min-width: 380px; }
+      .hero figcaption { padding-left: 0; padding-right: 0; }
+    }
+
+    /* ---------- Shop list ---------- */
+    .shop { padding-top: 44px; }
+    .shop__head { padding-bottom: 16px; border-bottom: 1px solid var(--line-2); }
+    .shop__title {
+      margin: 0;
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(28px, 7vw, 36px);
+      line-height: 1.1;
+    }
+    .shop__meta {
+      margin: 8px 0 0;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-2);
+    }
+
+    .cards {
+      display: grid;
+      gap: 16px;
+      margin: 0;
+      padding: 18px 0 0;
+      list-style: none;
+    }
+    @media (min-width: 660px) { .cards { grid-template-columns: 1fr 1fr; } }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      padding: 20px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 2px;
+      box-shadow: 0 1px 0 rgba(33, 27, 21, 0.03);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+    }
+    @media (hover: hover) {
+      .card:hover {
+        border-color: var(--line-2);
+        box-shadow: 0 16px 32px -20px rgba(33, 27, 21, 0.38);
+        transform: translateY(-2px);
+      }
+    }
+
+    .card__top { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+    .card__num {
+      min-width: 1.35em;
+      font-family: var(--serif);
+      font-size: 30px;
+      font-weight: 500;
+      line-height: 1;
+      color: var(--accent);
+      font-variant-numeric: lining-nums;
+    }
+    .card__cat {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ink-2);
+    }
+    .card__cat::before {
+      content: "";
+      display: inline-block;
+      width: 18px;
+      height: 1px;
+      margin-right: 8px;
+      vertical-align: middle;
+      background: var(--line-2);
+    }
+    .tag {
+      margin-left: auto;
+      padding: 3px 8px 2px;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      color: var(--accent);
+      background: rgba(156, 74, 39, 0.09);
+      border: 1px solid rgba(156, 74, 39, 0.24);
+      border-radius: 999px;
+    }
+    .card__name {
+      margin: 0 0 8px;
+      font-family: var(--serif);
+      font-weight: 600;
+      font-size: 23px;
+      line-height: 1.18;
+    }
+    .card__note { margin: 0 0 12px; font-size: 14px; line-height: 1.55; }
+    .card__spec {
+      margin: 0 0 14px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--line-2);
+      font-size: 12px;
+      line-height: 1.55;
+      letter-spacing: 0.01em;
+      color: var(--ink-2);
+    }
+    .card__rating {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 0 0 16px;
+      font-size: 12.5px;
+      color: var(--ink-2);
+    }
+    .card__rating .tag { margin-left: auto; }
+    .stars { color: #a4611c; letter-spacing: 0.05em; font-weight: 600; }
+
+    .card__buy { margin-top: auto; display: flex; flex-direction: column; gap: 12px; }
+    .card__price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; }
+    .price {
+      font-family: var(--serif);
+      font-size: 30px;
+      font-weight: 600;
+      line-height: 1;
+    }
+    .price-was { font-size: 12.5px; color: var(--ink-2); text-decoration: line-through; }
+    .price-off { font-size: 11px; font-weight: 600; letter-spacing: 0.04em; color: var(--accent); }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      min-height: 50px;
+      padding: 12px 18px;
+      font-family: var(--sans);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      color: var(--accent-ink);
+      text-decoration: none;
+      background: var(--ink);
+      border: 1px solid var(--ink);
+      border-radius: 2px;
+      -webkit-tap-highlight-color: transparent;
+      transition: background-color 0.18s ease, border-color 0.18s ease;
+    }
+    .btn:hover { background: var(--accent); border-color: var(--accent); }
+    .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .btn .arrow { display: inline-block; transition: transform 0.18s ease; }
+    .btn:hover .arrow { transform: translateX(3px); }
+
+    /* ---------- Footer ---------- */
+    .foot {
+      margin-top: 56px;
+      padding: 30px 0 44px;
+      text-align: center;
+      border-top: 1px solid var(--line-2);
+      background: linear-gradient(180deg, rgba(236, 227, 211, 0) 0%, rgba(236, 227, 211, 0.6) 100%);
+    }
+    .foot__brand {
+      margin: 0 0 10px;
+      padding-left: 0.24em;
+      font-family: var(--serif);
+      font-weight: 600;
+      font-size: 15px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+    }
+    .foot__fine {
+      max-width: 36em;
+      margin: 0 auto 18px;
+      font-size: 11px;
+      line-height: 1.65;
+      color: var(--ink-2);
+    }
+    .foot__copy { margin: 0; font-size: 11px; letter-spacing: 0.05em; color: var(--ink-2); }
+    .foot__top {
+      display: inline-block;
+      margin-top: 18px;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--accent);
+      border-bottom: 1px solid rgba(156, 74, 39, 0.35);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="masthead wrap">
+    <h1 class="masthead__logo">Room Shift</h1>
+    <p class="masthead__tagline">Tiny spaces, big shifts — shop the pieces from our videos.</p>
+    <div class="masthead__ornament" aria-hidden="true"><span>✦</span></div>
+    <p class="masthead__disclosure">As an Amazon Associate, I earn from qualifying purchases. Some images are AI-staged.</p>
+  </header>
+
+  <main id="top">
+
+    <!-- ============================================================
+         EPISODE BLOCK  ·  to add EP08 / EP09: copy this whole
+         <section class="episode"> … </section> block, place the new
+         episode ABOVE the older ones, and swap the eyebrow, title,
+         hero image and the <li class="card"> items.
+         One product = one <li class="card">…</li> item.
+         ============================================================ -->
+    <section class="episode" id="ep07" aria-labelledby="ep07-title">
+
+      <header class="episode__head wrap">
+        <p class="eyebrow">EP07 · Milan 4.2m²</p>
+        <h2 class="episode__title" id="ep07-title">One Lamp, <em>Three Moods</em></h2>
+        <p class="episode__dek">A 4.2m² Milan studio corner followed from first daylight to evening glow — and the seven pieces that build it.</p>
+      </header>
+
+      <figure class="hero">
+        <picture>
+          <source srcset="assets/ep07-hero.webp" type="image/webp">
+          <img src="assets/ep07-hero.jpg" width="756" height="1344" alt="Room Shift EP07 — a 4.2m² Milan studio corner at night: cream loveseat, white nightstand, arc floor lamp, framed sun print and a cream rug." fetchpriority="high">
+        </picture>
+        <figcaption>EP07 · Milan — evening light · AI-staged scene</figcaption>
+      </figure>
+
+      <div class="shop wrap">
+        <header class="shop__head">
+          <p class="eyebrow">Shop the episode</p>
+          <h2 class="shop__title">Seven pieces, one room</h2>
+          <p class="shop__meta">Prices checked on Amazon US · Dec 29, 2026</p>
+        </header>
+
+        <ol class="cards">
+
+          <!-- 01 · LAMP 12" -->
+          <li class="card">
+            <div class="card__top">
+              <span class="card__num">01</span>
+              <span class="card__cat">Floor lamp</span>
+            </div>
+            <h3 class="card__name">Artemide Tolomeo Mega 150W E26 Black Fiber Diffuser Floor Lamp — 12″</h3>
+            <p class="card__note">The arc lamp at the heart of the room — the one piece that changes the mood of everything else.</p>
+            <p class="card__spec">150W · E26 socket · black fiber diffuser · 12″ shade</p>
+            <div class="card__buy">
+              <div class="card__price"><span class="price">$1,630.00</span></div>
+              <a class="btn" href="https://www.amazon.com/dp/B00M1Z127M?tag=roomshift083-20" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
+          </li>
+
+          <!-- 02 · LAMP 14" -->
+          <li class="card">
+            <div class="card__top">
+              <span class="card__num">02</span>
+              <span class="card__cat">Floor lamp</span>
+            </div>
+            <h3 class="card__name">Artemide Tolomeo Mega 150W E26 Black Fiber Diffuser Floor Lamp — 14″</h3>
+            <p class="card__note">The larger shade of the same lamp — a wider pool of warm light.</p>
+            <p class="card__spec">150W · E26 socket · black fiber diffuser · 14″ shade</p>
+            <div class="card__buy">
+              <div class="card__price"><span class="price">$1,695.00</span></div>
+              <a class="btn" href="https://www.amazon.com/dp/B08HSQWZVB?tag=roomshift083-20" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
+          </li>
+
+          <!-- 03 · WALL ART -->
+          <li class="card">
+            <div class="card__top">
+              <span class="card__num">03</span>
+              <span class="card__cat">Wall art</span>
+            </div>
+            <h3 class="card__name">HAUS AND HUES Boho Framed Wall Art — Mid-Century Sun Print, 16×20, Natural Oak Frame</h3>
+            <p class="card__note">The terracotta sun print hung just behind the lamp.</p>
+            <p class="card__spec">16″ × 20″ · natural solid oak frame · plexiglass · earth-tone print</p>
+            <div class="card__rating"><span class="stars" aria-hidden="true">★</span> 4.5 <span>(96 ratings)</span></div>
+            <div class="card__buy">
+              <div class="card__price"><span class="price">$55.99</span></div>
+              <a class="btn" href="https://www.amazon.com/dp/B09HMZZ15D?tag=roomshift083-20" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
+          </li>
+
+          <!-- 04 · NIGHTSTAND -->
+          <li class="card">
+            <div class="card__top">
+              <span class="card__num">04</span>
+              <span class="card__cat">Nightstand</span>
+            </div>
+            <h3 class="card__name">GIANTEX Mid-Century Modern Nightstand — White, Sliding Doors</h3>
+            <p class="card__note">The compact white cube tucked beside the sofa.</p>
+            <p class="card__spec">16″W × 15.5″D × 19.5″H · white engineered wood · sliding doors · 4 metal legs</p>
+            <div class="card__rating"><span class="stars" aria-hidden="true">★</span> 4.0 <span>(28 ratings)</span><span class="tag">Amazon’s Choice</span></div>
+            <div class="card__buy">
+              <div class="card__price"><span class="price">$54.99</span><span class="price-was">$59.99</span><span class="price-off">−8%</span></div>
+              <a class="btn" href="https://www.amazon.com/dp/B0CR496BK8?tag=roomshift083-20" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
+          </li>
+
+          <!-- 05 · RUG -->
+          <li class="card">
+            <div class="card__top">
+              <span class="card__num">05</span>
+              <span class="card__cat">Area rug</span>
+            </div>
+            <h3 class="card__name">Hauteloom Nietzsche Area Rug — Bone &amp; Black Dotted Border, 5′3″ × 7′</h3>
+            <p class="card__note">A cream ground with a fine dark dotted frame to anchor the floor.</p>
+            <p class="card__spec">5′3″ × 7′ · polypropylene · flat-woven high pile · made in Turkey</p>
+            <div class="card__rating"><span class="stars" aria-hidden="true">★</span> 4.5 <span>(34 ratings)</span></div>
+            <div class="card__buy">
+              <div class="card__price"><span class="price">$123.52</span></div>
+              <a class="btn" href="https://www.amazon.com/dp/B0BZWLNST7?tag=roomshift083-20" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
+          </li>
+
+          <!-- 06 · LOVESEAT -->
+          <li class="card">
+            <div class="card__top">
+              <span class="card__num">06</span>
+              <span class="card__cat">Loveseat</span>
+            </div>
+            <h3 class="card__name">Vesgantti 48″ Loveseat Sofa — Beige Linen-Like, Solid Wood Legs</h3>
+            <p class="card__note">The two-seater that makes 4.2m² feel like a suite.</p>
+            <p class="card__spec">47.6″W × 20.7″D × 34.3″H · beige linen-like fabric · solid wood frame &amp; legs · removable covers</p>
+            <div class="card__rating"><span class="stars" aria-hidden="true">★</span> 4.4 <span>(416 ratings)</span><span class="tag">Amazon’s Choice</span></div>
+            <div class="card__buy">
+              <div class="card__price"><span class="price">$198.89</span></div>
+              <a class="btn" href="https://www.amazon.com/dp/B0GRV67QCS?tag=roomshift083-20" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
+          </li>
+
+          <!-- 07 · COFFEE TABLE -->
+          <li class="card">
+            <div class="card__top">
+              <span class="card__num">07</span>
+              <span class="card__cat">Coffee table</span>
+            </div>
+            <h3 class="card__name">FDW 39″ Lift Top Coffee Table — White, Hidden Storage</h3>
+            <p class="card__note">A white lift-top table for the spot in front of the sofa — it rises for laptop evenings and hides the clutter inside.</p>
+            <p class="card__spec">39″W · white melamine · hydraulic lift top · hidden compartment · 2 open lower shelves</p>
+            <div class="card__rating"><span class="stars" aria-hidden="true">★</span> 4.2 <span>(4,512 ratings)</span><span class="tag">Amazon’s Choice</span></div>
+            <div class="card__buy">
+              <div class="card__price"><span class="price">$69.99</span></div>
+              <a class="btn" href="https://www.amazon.com/dp/B0FNMGDKN7?tag=roomshift083-20" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+    <!-- ============ END EPISODE BLOCK (ep07) ============ -->
+
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p class="foot__brand">Room Shift</p>
+      <p class="foot__fine">Prices, ratings and “Amazon’s Choice” badges were checked on Amazon (US) on December 29, 2026 (KST) and can change at any time. As an Amazon Associate, I earn from qualifying purchases. Some images are AI-staged.</p>
+      <p class="foot__copy">© 2026 Room Shift</p>
+      <a class="foot__top" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+</body>
+</html>
